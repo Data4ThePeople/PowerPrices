@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home electricity prices by state, after inflation</title>
+<meta name="description" content="The change in residential electricity prices in every state after inflation: 1990 to 2024, and since 2024 by month.">
+<style>
+/* ==== d4tp_chart.css (pasted from ~/.claude/d4tp-process; do not edit here) ==== */
+/*__D4CSS__*/
+/* ==== this page ==== */
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #fff; }
+.wrap { max-width: 1100px; margin: 0 auto; padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+.wrap .d4-controls { gap: 8px 14px; }
+.key .ends { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; font-weight: 600; line-height: 1.3; }
+.key .bar { display: grid; grid-template-columns: repeat(9, 1fr); gap: 0 2px; margin-top: 4px; }
+.key .bar i { height: 14px; }
+.key .cuts { position: relative; height: 19px; font-size: 13px; line-height: 19px; color: var(--d4-text-muted); }
+.key small { font-size: inherit; }
+.key .cuts span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.mapbox { position: relative; }
+svg.chart { display: block; width: 100%; cursor: pointer; }
+.coast { fill: none; stroke: #9aa2ab; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.st { stroke: #fff; stroke-width: 1; vector-effect: non-scaling-stroke; }
+#ring { fill: none; stroke: #15181c; stroke-width: 2.5; vector-effect: non-scaling-stroke; pointer-events: none; }
+#dc line { stroke: var(--d4-text-muted); stroke-width: 1; }
+#dc .hit { fill: transparent; }
+#dc .box { stroke: var(--d4-text-muted); stroke-width: 1; }
+#dc text { font-size: 13px; font-weight: 600; }
+.panel { border-top: 1px solid var(--d4-grid); padding-top: 8px; display: grid; grid-template-columns: minmax(0, 330px) minmax(0, 1fr); gap: 6px 28px; font-size: 15px; }
+.panel h2 { margin: 0; font: 700 17px/1.3 var(--d4-font-body); }
+.panel p { margin: 2px 0 0; }
+.panel .mut { color: var(--d4-text-muted); font-size: 14px; line-height: 1.4; min-height: 2.8em; }   /* so the map does not move when a state is picked */
+.sum { display: grid; grid-template-columns: 1fr auto; gap: 0 12px; margin-top: 4px; }
+.sum span:nth-child(even) { text-align: right; font-weight: 600; }
+.trend svg { display: block; width: 100%; height: 120px; }
+.trend .d4-legend { gap: 0 16px; font-size: 14px; }
+.d4-tooltip .big { font-weight: 700; }
+.d4-footer { border-top: 1px solid var(--d4-grid); padding-top: 6px; }
+.page-only { display: none; }
+html:not(.embed) .page-only { display: block; }
+.caption { margin: 2px 0 0; font-size: 14px; font-style: italic; color: var(--d4-text-muted); }
+.tblwrap { max-height: 420px; overflow: auto; border: 1px solid var(--d4-grid); }
+[hidden] { display: none !important; }
+html.embed, html.embed body { height: 100%; overflow: hidden; }
+html.embed .wrap { height: 100%; max-width: none; gap: 8px; }
+html.embed .mapbox { flex: 1 1 auto; min-height: 0; }
+html.embed svg.chart { height: 100%; }
+@container (max-width: 699px) { .panel { grid-template-columns: 1fr; font-size: 14px; } .panel h2 { font-size: 16px; } }
+@container (max-width: 599px) { .wrap .d4-controls { gap: 8px; } .wrap .d4-controls select { flex: 1 1 40%; width: 0; min-width: 0; padding: 0 4px 0 8px; } .key .cuts span:not(:first-child):not(:last-child) small { display: none; } html.embed .wrap:has(#which:not([hidden])) .trend svg { height: 88px; } #which { width: 100%; } #which label { flex: 1; justify-content: center; } }
+</style>
+</head>
+<body>
+<div class="wrap d4-viz" id="wrap">
+  <header class="page-only">
+    <p class="d4-kicker" id="title"></p>
+    <p class="caption" id="caption"></p>
+  </header>
+  <div class="d4-controls">
+    <div class="d4-seg" id="which" role="radiogroup" aria-label="Period">
+      <label><input type="radio" name="map" value="long">1990 to 2024</label><label><input type="radio" name="map" value="recent">Since 2024</label>
+    </div>
+    <select class="d4-menu" id="state" aria-label="State"></select>
+    <select class="d4-menu" id="end" aria-label="Months compared"></select>
+  </div>
+  <div class="key" id="key"></div>
+  <div class="mapbox" id="mapbox">
+    <svg class="chart" id="chart" role="img" tabindex="0" aria-labelledby="chart-desc"></svg>
+    <p id="chart-desc" hidden></p>
+    <div class="d4-tooltip" id="tip" role="status"></div>
+  </div>
+  <div class="panel">
+    <div id="facts" aria-live="polite"></div>
+    <div class="trend"><ul class="d4-legend" id="tlegend"></ul><svg id="trend" role="img" aria-label=""></svg></div>
+  </div>
+  <p class="d4-footer" id="footer">
+    <span>Built by <b>Data 4 The People</b>. Sources: EIA, BLS. <span id="through"></span></span>
+    <button class="d4-disclose" id="notes-btn" aria-expanded="false" aria-controls="notes">Notes and disclaimers</button>
+  </p>
+  <div class="d4-notes" id="notes" hidden>
+    <p><strong>After inflation.</strong> Every price is adjusted with the Consumer Price Index (CPI-U, all items, U.S. city average, not seasonally adjusted).
+    Zero means the price rose exactly as fast as prices overall.</p>
+    <p><strong>What a price is.</strong> What homes paid for electricity divided by the electricity they used, in cents per kilowatt-hour. It is an average, not a rate on any one bill.</p>
+    <p><strong>1990 to 2024.</strong> Full years, in 2024 dollars. Both years cover all types of electricity providers together.</p>
+    <p><strong>Since 2024.</strong> The average of January to the month you pick, against the same months of 2024, in dollars of the last month. Matching the months
+    keeps seasons from skewing the result. Each month counts the same. The shortest window is four months.</p>
+    <p><strong>Monthly prices can change.</strong> EIA revises them, and one unusual month can move a state's result. In July 2026, EIA's price for Maryland in March 2026
+    was 35.85 cents. EIA has since changed it to 22.20 cents. This map uses the prices EIA shows now.</p>
+    <p><strong>Colors.</strong> Both maps use the same steps. Gray is a change of less than 2% either way.</p>
+    <p><strong>Sources.</strong> U.S. Energy Information Administration (EIA), residential electricity prices by state. Bureau of Labor Statistics (BLS), series CUUR0000SA0.</p>
+    <p>With the map selected, the arrow keys move through the states in alphabetical order. <a href="https://www.data4thepeople.com/p/cheaper-for-generation-then-the-surge" target="_blank" rel="noopener">Read the post</a>.</p>
+  </div>
+  <div class="page-only">
+    <details><summary>Show the numbers as a table</summary><div class="tblwrap"><table id="table"></table></div></details>
+  </div>
+</div>
+<script>
+const DATA = __DATA__;
+(function () {
+  'use strict';
+  const framed = (() => { try { return window.self !== window.top; } catch (e) { return true; } })();
+  if (framed) document.documentElement.classList.add('embed');
+  const $ = id => document.getElementById(id), wrap = $('wrap'), box = $('mapbox'), svg = $('chart'), tip = $('tip'), NS = 'http://www.w3.org/2000/svg';
+  const el = (n, a, p) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; };
+  const MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const S = DATA.s.filter(s => s.d), US = DATA.s.find(s => !s.d), E = DATA.ends, last = E[E.length - 1], Y = DATA.years, BASE = '2024';
+  const mi = (y, m) => DATA.months.indexOf(y + '-' + String(m).padStart(2, '0')), month = e => MON[+e.slice(5) - 1], when = e => month(e) + ' ' + e.slice(0, 4);
+  const CUT = [-30, -20, -10, -2, 2, 10, 20, 30], FILL = ['#0b5cab', '#4c87c3', '#8bb2da', '#b9d2ea', '#e9ebee', '#f7cfae', '#efa671', '#e2843f', '#d55e00'];
+  const q = new URLSearchParams(location.search), find = n => S.find(s => s.n.toLowerCase() === (n || '').toLowerCase()) || null;
+  const st = { map: q.get('map') === 'long' ? 'long' : 'recent', e: E.includes(q.get('end')) ? q.get('end') : last, s: find(q.get('state')) };
+  let at = null;
+
+  // {then, now, pct, a: prices then by month, b: prices now by month (or every year)}
+  function calc(s) {
+    if (st.map === 'long') { const c = DATA.ycpi, n = Y.length - 1, all = s.p.map((v, i) => v === null ? null : v * c[n] / c[i]); return { then: all[0], now: all[n], pct: 100 * (all[n] / all[0] - 1), b: all }; }
+    const n = +st.e.slice(5), y = st.e.slice(0, 4), base = DATA.mcpi[mi(y, n)], get = yr => Array.from({ length: n }, (_, k) => s.m[mi(yr, k + 1)] * base / DATA.mcpi[mi(yr, k + 1)]), mean = v => v.reduce((p, x) => p + x, 0) / n;
+    const a = get(BASE), b = get(y); return { then: mean(a), now: mean(b), pct: 100 * (mean(b) / mean(a) - 1), a, b };
+  }
+  const r1 = v => Math.round(v * 10) / 10 || 0, pct = v => (r1(v) > 0 ? '+' : r1(v) < 0 ? '−' : '') + Math.abs(r1(v)).toFixed(1) + '%', cents = v => v.toFixed(1) + '¢';
+  const words = v => r1(v) === 0 ? 'no change' : (v > 0 ? 'up ' : 'down ') + Math.abs(r1(v)).toFixed(1) + '%', color = v => FILL[CUT.filter(c => v >= c).length];
+  const names = () => st.map === 'long' ? ['1990', '2024'] : [BASE, st.e.slice(0, 4)].map(y => `January to ${month(st.e)} ${y}`), dollars = () => st.map === 'long' ? '2024 dollars' : when(st.e) + ' dollars';
+
+  // map
+  const VB = [44, 5, 838, 496], coast = el('g', {}, svg), land = el('g', {}, svg), ring = el('path', { id: 'ring' }, svg), dcg = el('g', { id: 'dc' }, svg); svg.setAttribute('viewBox', VB.join(' '));
+  S.forEach(s => {
+    el('path', { d: s.d, class: 'coast' }, coast); s.el = el('path', { d: s.d, class: 'st', 'data-state': s.n }, land);
+    const big = s.d.split('M').slice(1).map(p => p.replace('Z', '').split('L').map(c => c.split(' ').map(Number))).sort((a, b) => b.length - a.length)[0], xs = big.map(p => p[0]), ys = big.map(p => p[1]);
+    s.x = (Math.min(...xs) + Math.max(...xs)) / 2; s.y = (Math.min(...ys) + Math.max(...ys)) / 2; s.w = Math.max(...xs) - Math.min(...xs);
+  });
+  const DC = find('District of Columbia'); land.appendChild(DC.el); let scale = 1, off = [0, 0];
+  $('key').innerHTML = `<div class="ends"><span style="color:var(--d4-s1-text)">Cheaper</span><span style="color:var(--d4-s7-text)">More expensive</span></div><div class="bar" aria-hidden="true">${FILL.map(c => `<i style="background:${c}"></i>`).join('')}</div><div class="cuts">${CUT.map((c, i) => `<span style="left:${100 * (i + 1) / 9}%">${c > 0 ? '+' : '−'}${Math.abs(c)}<small>%</small></span>`).join('')}</div>`;
+
+  function fit() {
+    const W = box.clientWidth, H = framed ? Math.max(120, box.clientHeight) : Math.round(Math.min(600, W * VB[3] / VB[2]));
+    svg.setAttribute('width', W); svg.setAttribute('height', H); scale = Math.min(W / VB[2], H / VB[3]); off = [(W - VB[2] * scale) / 2, (H - VB[3] * scale) / 2];
+    // the DC label keeps its size in pixels, so it stays easy to tap on a phone
+    dcg.innerHTML = ''; const k = 1 / scale, w = 34 * k, h = 24 * k, x = VB[0] + VB[2] - w - 3 * k, y = 322;
+    el('line', { x1: DC.x, y1: DC.y, x2: x + w / 2, y2: y, 'vector-effect': 'non-scaling-stroke' }, dcg);
+    el('rect', { class: 'box', x, y, width: w, height: h, rx: 2 * k, 'vector-effect': 'non-scaling-stroke' }, dcg);
+    const t = el('text', { x: x + w / 2, y: y + 16.5 * k, 'text-anchor': 'middle' }, dcg); t.style.fontSize = 13 * k + 'px'; t.textContent = 'DC';
+    el('rect', { class: 'hit', x: x - 8 * k, y: y - 10 * k, width: w + 11 * k, height: h + 20 * k }, dcg); paintDC(); trend();
+  }
+  function paintDC() { const b = dcg.querySelector('.box'), t = dcg.querySelector('text'); if (!b) return; const c = color(DC.r.pct); b.style.fill = c; t.style.fill = c === FILL[0] || c === FILL[1] ? '#fff' : '#15181c'; b.style.stroke = b.style.strokeWidth = ''; if (st.s === DC) { b.style.stroke = '#15181c'; b.style.strokeWidth = '2.5px'; } }
+  function draw() {
+    S.forEach(s => { s.r = calc(s); s.el.style.fill = color(s.r.pct); }); US.r = calc(US);
+    [...S].sort((a, b) => b.r.pct - a.r.pct).forEach((s, i) => { s.rank = i + 1; });
+    ring.setAttribute('d', st.s ? st.s.d : ''); paintDC(); $('end').hidden = st.map === 'long';
+    const up = S.filter(s => r1(s.r.pct) > 0).length, down = S.filter(s => r1(s.r.pct) < 0).length, o = [...S].sort((a, b) => a.rank - b.rank), title = st.map === 'long' ? 'Home electricity prices after inflation, 1990 to 2024' : 'Home electricity prices after inflation, since 2024';
+    $('title').textContent = title; $('caption').textContent = `Change in the average price per kilowatt-hour by state, ${st.map === 'long' ? '1990 to 2024' : `${names()[1]} against the same months of 2024`}.`;
+    $('through').textContent = st.map === 'long' ? 'Data through 2024.' : 'Newest month: ' + when(last) + '.';
+    $('chart-desc').textContent = `Map of the 50 states and DC. After inflation, the home electricity price rose in ${up} and fell in ${down}, comparing ${names()[1]} with ${names()[0]}. Largest increase: ${o[0].n}, ${words(o[0].r.pct)}. Largest decline: ${o[50].n}, ${words(o[50].r.pct)}. Arrow keys move through the states.`;
+    facts(up, down); trend(); if (at) show(at);
+    if (!framed) { const p = new URLSearchParams(); p.set('map', st.map); if (st.map === 'recent' && st.e !== last) p.set('end', st.e); if (st.s) p.set('state', st.s.n); history.replaceState(null, '', location.pathname + '?' + p); table(); }
+  }
+  function count(sign, short) { const v = S.filter(s => r1(s.r.pct) * sign > 0), dc = v.includes(DC), n = v.length - dc; return `${n}${short ? '' : ' states'}${dc ? ' and DC' : ''}`; }
+  function facts(up, down) {
+    const s = st.s || US, r = s.r, n = names();
+    $('facts').innerHTML = `<h2>${st.s ? `${s.n}: ${words(r.pct)}` : up > down ? `Up in ${count(1)}, down in ${count(-1, true)}` : `Down in ${count(-1)}, up in ${count(1, true)}`}</h2>` + `<p>United States: ${words(US.r.pct)}</p>` +
+      `<div class="sum"><span>${n[0]}</span><span>${cents(r.then)}</span><span>${n[1]}</span><span>${cents(r.now)}</span></div><p class="mut">Per kilowatt-hour, in ${dollars()}.${st.s ? '' : ' Select a state to see its numbers.'}</p>`;
+  }
+  function trend() {
+    const t = $('trend'), W = t.clientWidth || 300, H = t.clientHeight || 120, s = st.s || US, r = s.r; if (!W || !r) return; t.innerHTML = ''; t.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    const L = 36, R = W - 10, T = 8, B = H - 22, n = r.b.length - 1, x = i => L + (R - L) * i / n, lines = r.a ? [[r.a, 'var(--d4-context)'], [r.b, 'var(--d4-s1)']] : [[r.b, 'var(--d4-s1)']];
+    const v = lines.flatMap(l => l[0]).filter(a => a !== null), raw = Math.max(.6, Math.max(...v) - Math.min(...v)) / 2, p = 10 ** Math.floor(Math.log10(raw)), step = Math.max(1, [1, 2, 5, 10].map(k => k * p).find(k => k >= raw)), lo = Math.floor(Math.min(...v) / step) * step, hi = Math.max(lo + step, Math.ceil(Math.max(...v) / step) * step), y = a => B - (B - T) * (a - lo) / (hi - lo);
+    const text = (X, Yy, s, a) => { const o = el('text', { x: X, y: Yy, 'text-anchor': a, class: 'd4-axis' }, t); o.style.fontSize = '13px'; o.textContent = s; };
+    for (let a = lo; a <= hi + step / 2; a += step) { el('line', { x1: L, x2: R, y1: y(a), y2: y(a), stroke: 'var(--d4-grid)' }, t); text(L - 6, y(a) + 4, Math.round(a) + '¢', 'end'); }
+    if (r.a) { const every = Math.ceil((n + 1) / Math.max(2, Math.floor((R - L) / 40))); for (let i = 0; i <= n; i += every) text(x(i), H - 5, MON[i].slice(0, 3), i ? i === n ? 'end' : 'middle' : 'start'); }
+    else [0, 10, 20, 30].forEach(i => text(x(i), H - 5, Y[i], i ? 'middle' : 'start'));
+    lines.forEach(([z, c]) => { let d = '', pen = 'M'; z.forEach((a, i) => { if (a === null) { pen = 'M'; return; } d += pen + x(i).toFixed(1) + ' ' + y(a).toFixed(1); pen = 'L'; }); el('path', { d, fill: 'none', 'stroke-width': 2.5, 'stroke-linejoin': 'round', style: 'stroke:' + c }, t); el('circle', { cx: x(n), cy: y(z[n]), r: 3.5, style: 'fill:' + c }, t); });
+    $('tlegend').innerHTML = r.a ? `<li style="color:var(--d4-s1-text)">${st.e.slice(0, 4)}</li><li style="color:var(--d4-text-muted)">2024</li><li><small>${st.s ? st.s === DC ? 'DC' : s.n : 'United States'}, price each month</small></li>` : `<li style="color:var(--d4-s1-text)">${st.s ? s.n : 'United States'} <small>price each year</small></li>`;
+    t.setAttribute('aria-label', `${s.n === US.n ? 'United States' : s.n}: price after inflation, ${r.a ? `by month, January to ${month(st.e)}, ${st.e.slice(0, 4)} against 2024` : 'by year, 1990 to 2024'}.`);
+  }
+  function show(s) {
+    at = s; const n = names(); tip.innerHTML = `<b>${s.n}</b><div class="big">${words(s.r.pct).replace(/^./, c => c.toUpperCase())} after inflation</div><div><strong>${cents(s.r.then)}</strong> ${n[0]}</div><div><strong>${cents(s.r.now)}</strong> ${n[1]}</div>`;
+    tip.classList.add('on'); const W = box.clientWidth, H = box.clientHeight, a = tip.offsetWidth, h = tip.offsetHeight, X = off[0] + (s.x - VB[0]) * scale, Yy = off[1] + (s.y - VB[1]) * scale, half = s.w * scale / 2;
+    let L = X + half + 10; if (L + a > W - 2) L = X - half - a - 10; if (L < 2) L = X > W / 2 ? 2 : W - a - 2;
+    tip.style.left = L + 'px'; tip.style.top = Math.max(2, Math.min(Yy - h / 2, H - h - 2)) + 'px';
+  }
+  function hide() { at = null; tip.classList.remove('on'); }
+  function under(e) {
+    if (e.target.closest && e.target.closest('#dc')) return DC;
+    const direct = S.find(s => s.el === e.target), mouse = e.pointerType === 'mouse'; if (direct && (mouse || direct === DC)) return direct;
+    const b = svg.getBoundingClientRect(), x = VB[0] + (e.clientX - b.left - off[0]) / scale, y = VB[1] + (e.clientY - b.top - off[1]) / scale;
+    const small = S.filter(s => s.w < 26 && s !== DC).map(s => [Math.hypot(s.x - x, s.y - y) * scale, s]).sort((a, c) => a[0] - c[0])[0];   // small states get a larger target; DC has its label
+    return small && small[0] < (direct ? 6 : 13) ? small[1] : direct || null;
+  }
+  const pick = s => { st.s = s; $('state').value = s ? s.n : ''; draw(); };
+  svg.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const s = under(e); s ? show(s) : hide(); });
+  svg.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') hide(); });
+  svg.addEventListener('click', e => { const s = under(e); if (!s) { hide(); return; } pick(st.s === s ? null : s); if (e.pointerType !== 'mouse') hide(); });
+  svg.addEventListener('blur', hide);
+  svg.addEventListener('pointerdown', () => { svg.style.outline = 'none'; }); svg.addEventListener('keydown', () => { svg.style.outline = ''; });   // the focus ring is for the keyboard
+  svg.addEventListener('keydown', e => {
+    const i = S.indexOf(at || st.s), n = S.length, k = { ArrowRight: i + 1, ArrowDown: i + 1, ArrowLeft: i < 0 ? n - 1 : i - 1, ArrowUp: i < 0 ? n - 1 : i - 1, Home: 0, End: n - 1 }[e.key];
+    if (k === undefined) { if (e.key === 'Escape') { hide(); pick(null); } return; } e.preventDefault(); const s = S[Math.max(0, Math.min(n - 1, k))]; pick(s); show(s);
+  });
+
+  // controls. In an article frame that names its map, the switch between the two maps stays out of the way
+  $('which').hidden = framed && q.has('map');
+  document.querySelectorAll('input[name=map]').forEach(i => { i.checked = i.value === st.map; i.addEventListener('change', () => { st.map = i.value; hide(); draw(); }); });
+  $('state').innerHTML = '<option value="">Select a state</option>' + S.map(s => `<option>${s.n}</option>`).join(''); $('state').value = st.s ? st.s.n : '';
+  $('state').addEventListener('change', e => { hide(); pick(find(e.target.value)); });
+  $('end').innerHTML = [...E].reverse().map(e => `<option value="${e}">Jan to ${month(e).slice(0, 3)} ${e.slice(0, 4)}</option>`).join(''); $('end').value = st.e;
+  $('end').addEventListener('change', e => { st.e = e.target.value; hide(); draw(); });
+
+  function table() { const n = names(); $('table').innerHTML = `<thead><tr><th>State</th><th>${n[0]}</th><th>${n[1]}</th><th>Change</th></tr></thead><tbody>` + [...S, US].map(s => `<tr><td>${s === US ? 'United States' : s.n}</td><td>${s.r.then.toFixed(2)}¢</td><td>${s.r.now.toFixed(2)}¢</td><td>${pct(s.r.pct)}</td></tr>`).join('') + '</tbody>'; }
+  const btn = $('notes-btn'), notes = $('notes');
+  function setNotes(open) { btn.setAttribute('aria-expanded', String(open)); notes.hidden = !open; if (open && framed) { notes.style.setProperty('--d4-notes-bottom', Math.ceil(wrap.getBoundingClientRect().bottom - $('footer').getBoundingClientRect().top + 4) + 'px'); notes.scrollTop = 0; } }
+  btn.addEventListener('click', () => { hide(); setNotes(notes.hidden); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !notes.hidden) { setNotes(false); btn.focus(); } });
+  draw(); fit(); let raf = 0; new ResizeObserver(() => { cancelAnimationFrame(raf); raf = requestAnimationFrame(fit); }).observe(framed ? box : wrap);
+})();
+</script>
+</body>
+</html>

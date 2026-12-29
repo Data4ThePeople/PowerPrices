@@ -1,0 +1,1145 @@
+month,abbr,state,cents_per_kwh
+2024-01,AK,Alaska,23.91
+2024-01,AL,Alabama,14.48
+2024-01,AR,Arkansas,11.27
+2024-01,AZ,Arizona,14.06
+2024-01,CA,California,29.62
+2024-01,CO,Colorado,14.22
+2024-01,CT,Connecticut,27.34
+2024-01,DC,District of Columbia,16.88
+2024-01,DE,Delaware,15.62
+2024-01,FL,Florida,14.72
+2024-01,GA,Georgia,12.27
+2024-01,HI,Hawaii,44.45
+2024-01,IA,Iowa,11.78
+2024-01,ID,Idaho,10.71
+2024-01,IL,Illinois,14.77
+2024-01,IN,Indiana,13.7
+2024-01,KS,Kansas,12.91
+2024-01,KY,Kentucky,12.24
+2024-01,LA,Louisiana,10.93
+2024-01,MA,Massachusetts,28.35
+2024-01,MD,Maryland,17.45
+2024-01,ME,Maine,27.39
+2024-01,MI,Michigan,18.49
+2024-01,MN,Minnesota,14.24
+2024-01,MO,Missouri,10.66
+2024-01,MS,Mississippi,12.66
+2024-01,MT,Montana,11.97
+2024-01,NC,North Carolina,12.84
+2024-01,ND,North Dakota,9.95
+2024-01,NE,Nebraska,9.64
+2024-01,NH,New Hampshire,24.85
+2024-01,NJ,New Jersey,17.82
+2024-01,NM,New Mexico,13.08
+2024-01,NV,Nevada,16.37
+2024-01,NY,New York,23.49
+2024-01,OH,Ohio,15.47
+2024-01,OK,Oklahoma,10.44
+2024-01,OR,Oregon,13.92
+2024-01,PA,Pennsylvania,17.37
+2024-01,RI,Rhode Island,31.37
+2024-01,SC,South Carolina,13.28
+2024-01,SD,South Dakota,11.33
+2024-01,TN,Tennessee,11.87
+2024-01,TX,Texas,14.35
+2024-01,US,U.S. Total,15.41
+2024-01,UT,Utah,11.31
+2024-01,VA,Virginia,13.33
+2024-01,VT,Vermont,20.8
+2024-01,WA,Washington,11.07
+2024-01,WI,Wisconsin,16.51
+2024-01,WV,West Virginia,13.62
+2024-01,WY,Wyoming,10.98
+2024-02,AK,Alaska,23
+2024-02,AL,Alabama,15.09
+2024-02,AR,Arkansas,11.94
+2024-02,AZ,Arizona,14.41
+2024-02,CA,California,31.41
+2024-02,CO,Colorado,14.48
+2024-02,CT,Connecticut,29.51
+2024-02,DC,District of Columbia,17.15
+2024-02,DE,Delaware,15.83
+2024-02,FL,Florida,15.24
+2024-02,GA,Georgia,12.92
+2024-02,HI,Hawaii,44.09
+2024-02,IA,Iowa,12.07
+2024-02,ID,Idaho,11.18
+2024-02,IL,Illinois,15.6
+2024-02,IN,Indiana,14.07
+2024-02,KS,Kansas,13.6
+2024-02,KY,Kentucky,12.47
+2024-02,LA,Louisiana,11.39
+2024-02,MA,Massachusetts,29.32
+2024-02,MD,Maryland,17.58
+2024-02,ME,Maine,24.8
+2024-02,MI,Michigan,18.72
+2024-02,MN,Minnesota,14.58
+2024-02,MO,Missouri,11.27
+2024-02,MS,Mississippi,13.15
+2024-02,MT,Montana,11.95
+2024-02,NC,North Carolina,14.88
+2024-02,ND,North Dakota,10.53
+2024-02,NE,Nebraska,10.47
+2024-02,NH,New Hampshire,23.56
+2024-02,NJ,New Jersey,17.65
+2024-02,NM,New Mexico,13.73
+2024-02,NV,Nevada,16.69
+2024-02,NY,New York,24.3
+2024-02,OH,Ohio,15.67
+2024-02,OK,Oklahoma,11.09
+2024-02,OR,Oregon,14.32
+2024-02,PA,Pennsylvania,17.27
+2024-02,RI,Rhode Island,31.17
+2024-02,SC,South Carolina,13.94
+2024-02,SD,South Dakota,11.9
+2024-02,TN,Tennessee,11.81
+2024-02,TX,Texas,14.48
+2024-02,US,U.S. Total,16.1
+2024-02,UT,Utah,11.51
+2024-02,VA,Virginia,13.8
+2024-02,VT,Vermont,21.06
+2024-02,WA,Washington,11.38
+2024-02,WI,Wisconsin,16.98
+2024-02,WV,West Virginia,13.95
+2024-02,WY,Wyoming,11.56
+2024-03,AK,Alaska,24.84
+2024-03,AL,Alabama,15.96
+2024-03,AR,Arkansas,12.92
+2024-03,AZ,Arizona,14.88
+2024-03,CA,California,32.46
+2024-03,CO,Colorado,14.41
+2024-03,CT,Connecticut,29.12
+2024-03,DC,District of Columbia,17.71
+2024-03,DE,Delaware,16.7
+2024-03,FL,Florida,14.65
+2024-03,GA,Georgia,13.49
+2024-03,HI,Hawaii,45.39
+2024-03,IA,Iowa,12.77
+2024-03,ID,Idaho,10.99
+2024-03,IL,Illinois,15.95
+2024-03,IN,Indiana,14.5
+2024-03,KS,Kansas,14.07
+2024-03,KY,Kentucky,12.99
+2024-03,LA,Louisiana,12.52
+2024-03,MA,Massachusetts,29.7
+2024-03,MD,Maryland,18.07
+2024-03,ME,Maine,23.84
+2024-03,MI,Michigan,18.85
+2024-03,MN,Minnesota,14.88
+2024-03,MO,Missouri,12.4
+2024-03,MS,Mississippi,14.16
+2024-03,MT,Montana,12.2
+2024-03,NC,North Carolina,15.34
+2024-03,ND,North Dakota,10.51
+2024-03,NE,Nebraska,11.34
+2024-03,NH,New Hampshire,22.3
+2024-03,NJ,New Jersey,18.01
+2024-03,NM,New Mexico,14.15
+2024-03,NV,Nevada,16.81
+2024-03,NY,New York,23.69
+2024-03,OH,Ohio,16.2
+2024-03,OK,Oklahoma,11.6
+2024-03,OR,Oregon,14.4
+2024-03,PA,Pennsylvania,17.97
+2024-03,RI,Rhode Island,30.47
+2024-03,SC,South Carolina,14.56
+2024-03,SD,South Dakota,12.13
+2024-03,TN,Tennessee,12.98
+2024-03,TX,Texas,15.02
+2024-03,US,U.S. Total,16.67
+2024-03,UT,Utah,11.48
+2024-03,VA,Virginia,14.54
+2024-03,VT,Vermont,21.56
+2024-03,WA,Washington,11.7
+2024-03,WI,Wisconsin,17.01
+2024-03,WV,West Virginia,15.29
+2024-03,WY,Wyoming,11.65
+2024-04,AK,Alaska,25.01
+2024-04,AL,Alabama,15.95
+2024-04,AR,Arkansas,12.65
+2024-04,AZ,Arizona,15.2
+2024-04,CA,California,34.49
+2024-04,CO,Colorado,14.49
+2024-04,CT,Connecticut,29.59
+2024-04,DC,District of Columbia,17.93
+2024-04,DE,Delaware,17.66
+2024-04,FL,Florida,14.63
+2024-04,GA,Georgia,14.04
+2024-04,HI,Hawaii,45.36
+2024-04,IA,Iowa,13.01
+2024-04,ID,Idaho,11.37
+2024-04,IL,Illinois,16.51
+2024-04,IN,Indiana,15.33
+2024-04,KS,Kansas,14.23
+2024-04,KY,Kentucky,12.99
+2024-04,LA,Louisiana,12.21
+2024-04,MA,Massachusetts,29.51
+2024-04,MD,Maryland,17.85
+2024-04,ME,Maine,21.49
+2024-04,MI,Michigan,19.38
+2024-04,MN,Minnesota,15.26
+2024-04,MO,Missouri,12.35
+2024-04,MS,Mississippi,14.58
+2024-04,MT,Montana,12.5
+2024-04,NC,North Carolina,14.72
+2024-04,ND,North Dakota,11.4
+2024-04,NE,Nebraska,11.58
+2024-04,NH,New Hampshire,22.84
+2024-04,NJ,New Jersey,18.46
+2024-04,NM,New Mexico,13.81
+2024-04,NV,Nevada,16.59
+2024-04,NY,New York,23.03
+2024-04,OH,Ohio,16.66
+2024-04,OK,Oklahoma,12.23
+2024-04,OR,Oregon,14.69
+2024-04,PA,Pennsylvania,18.31
+2024-04,RI,Rhode Island,28.15
+2024-04,SC,South Carolina,14.6
+2024-04,SD,South Dakota,12.67
+2024-04,TN,Tennessee,12.58
+2024-04,TX,Texas,15.13
+2024-04,US,U.S. Total,16.86
+2024-04,UT,Utah,11.61
+2024-04,VA,Virginia,14.78
+2024-04,VT,Vermont,21.7
+2024-04,WA,Washington,11.82
+2024-04,WI,Wisconsin,17.35
+2024-04,WV,West Virginia,15.53
+2024-04,WY,Wyoming,12.17
+2024-05,AK,Alaska,25.15
+2024-05,AL,Alabama,14.82
+2024-05,AR,Arkansas,12.32
+2024-05,AZ,Arizona,15.45
+2024-05,CA,California,34.55
+2024-05,CO,Colorado,14.52
+2024-05,CT,Connecticut,26.75
+2024-05,DC,District of Columbia,17.84
+2024-05,DE,Delaware,17.39
+2024-05,FL,Florida,13.61
+2024-05,GA,Georgia,14.86
+2024-05,HI,Hawaii,44.28
+2024-05,IA,Iowa,14.15
+2024-05,ID,Idaho,11.48
+2024-05,IL,Illinois,16.52
+2024-05,IN,Indiana,15.26
+2024-05,KS,Kansas,14
+2024-05,KY,Kentucky,12.93
+2024-05,LA,Louisiana,11.61
+2024-05,MA,Massachusetts,28.77
+2024-05,MD,Maryland,17.62
+2024-05,ME,Maine,20.94
+2024-05,MI,Michigan,19.56
+2024-05,MN,Minnesota,15.86
+2024-05,MO,Missouri,12.46
+2024-05,MS,Mississippi,13.8
+2024-05,MT,Montana,13.24
+2024-05,NC,North Carolina,13.92
+2024-05,ND,North Dakota,13.1
+2024-05,NE,Nebraska,11.96
+2024-05,NH,New Hampshire,23.11
+2024-05,NJ,New Jersey,18.57
+2024-05,NM,New Mexico,13.63
+2024-05,NV,Nevada,16.18
+2024-05,NY,New York,23.68
+2024-05,OH,Ohio,16.56
+2024-05,OK,Oklahoma,11.49
+2024-05,OR,Oregon,15.12
+2024-05,PA,Pennsylvania,18.56
+2024-05,RI,Rhode Island,28.29
+2024-05,SC,South Carolina,13.78
+2024-05,SD,South Dakota,13.43
+2024-05,TN,Tennessee,12.27
+2024-05,TX,Texas,14.83
+2024-05,US,U.S. Total,16.4
+2024-05,UT,Utah,11.49
+2024-05,VA,Virginia,14.81
+2024-05,VT,Vermont,22.15
+2024-05,WA,Washington,12.14
+2024-05,WI,Wisconsin,17.86
+2024-05,WV,West Virginia,15.95
+2024-05,WY,Wyoming,12.78
+2024-06,AK,Alaska,25.53
+2024-06,AL,Alabama,15.12
+2024-06,AR,Arkansas,12.41
+2024-06,AZ,Arizona,15.11
+2024-06,CA,California,33.24
+2024-06,CO,Colorado,14.96
+2024-06,CT,Connecticut,25.97
+2024-06,DC,District of Columbia,17.16
+2024-06,DE,Delaware,16.42
+2024-06,FL,Florida,13.86
+2024-06,GA,Georgia,15.48
+2024-06,HI,Hawaii,42.65
+2024-06,IA,Iowa,14.76
+2024-06,ID,Idaho,12.2
+2024-06,IL,Illinois,16.01
+2024-06,IN,Indiana,14.81
+2024-06,KS,Kansas,14.11
+2024-06,KY,Kentucky,12.87
+2024-06,LA,Louisiana,11.53
+2024-06,MA,Massachusetts,28.27
+2024-06,MD,Maryland,17.41
+2024-06,ME,Maine,22.4
+2024-06,MI,Michigan,19.99
+2024-06,MN,Minnesota,16.54
+2024-06,MO,Missouri,14.54
+2024-06,MS,Mississippi,13.34
+2024-06,MT,Montana,13.56
+2024-06,NC,North Carolina,13.45
+2024-06,ND,North Dakota,13.67
+2024-06,NE,Nebraska,12.7
+2024-06,NH,New Hampshire,22.52
+2024-06,NJ,New Jersey,19.9
+2024-06,NM,New Mexico,14.06
+2024-06,NV,Nevada,15.5
+2024-06,NY,New York,24.6
+2024-06,OH,Ohio,15.83
+2024-06,OK,Oklahoma,12.18
+2024-06,OR,Oregon,15.21
+2024-06,PA,Pennsylvania,17.67
+2024-06,RI,Rhode Island,27.27
+2024-06,SC,South Carolina,13.9
+2024-06,SD,South Dakota,13.96
+2024-06,TN,Tennessee,12.37
+2024-06,TX,Texas,14.55
+2024-06,US,U.S. Total,16.38
+2024-06,UT,Utah,11.88
+2024-06,VA,Virginia,15.1
+2024-06,VT,Vermont,21.76
+2024-06,WA,Washington,12.31
+2024-06,WI,Wisconsin,17.62
+2024-06,WV,West Virginia,15.45
+2024-06,WY,Wyoming,12.87
+2024-07,AK,Alaska,25.81
+2024-07,AL,Alabama,15.03
+2024-07,AR,Arkansas,12.45
+2024-07,AZ,Arizona,14.82
+2024-07,CA,California,32.73
+2024-07,CO,Colorado,15.22
+2024-07,CT,Connecticut,28
+2024-07,DC,District of Columbia,17.07
+2024-07,DE,Delaware,15.61
+2024-07,FL,Florida,13.71
+2024-07,GA,Georgia,15.16
+2024-07,HI,Hawaii,42.93
+2024-07,IA,Iowa,14.88
+2024-07,ID,Idaho,12.17
+2024-07,IL,Illinois,15.19
+2024-07,IN,Indiana,14.71
+2024-07,KS,Kansas,14.85
+2024-07,KY,Kentucky,12.45
+2024-07,LA,Louisiana,11.61
+2024-07,MA,Massachusetts,28.92
+2024-07,MD,Maryland,17.24
+2024-07,ME,Maine,23.15
+2024-07,MI,Michigan,19.81
+2024-07,MN,Minnesota,16.5
+2024-07,MO,Missouri,14.61
+2024-07,MS,Mississippi,12.94
+2024-07,MT,Montana,13.42
+2024-07,NC,North Carolina,13.67
+2024-07,ND,North Dakota,12.94
+2024-07,NE,Nebraska,12.08
+2024-07,NH,New Hampshire,21.79
+2024-07,NJ,New Jersey,20.7
+2024-07,NM,New Mexico,14.89
+2024-07,NV,Nevada,13.56
+2024-07,NY,New York,25.09
+2024-07,OH,Ohio,15.78
+2024-07,OK,Oklahoma,12.76
+2024-07,OR,Oregon,14.94
+2024-07,PA,Pennsylvania,17.43
+2024-07,RI,Rhode Island,25.76
+2024-07,SC,South Carolina,13.82
+2024-07,SD,South Dakota,13.53
+2024-07,TN,Tennessee,12.16
+2024-07,TX,Texas,14.7
+2024-07,US,U.S. Total,16.62
+2024-07,UT,Utah,12.52
+2024-07,VA,Virginia,14.17
+2024-07,VT,Vermont,21.1
+2024-07,WA,Washington,12.04
+2024-07,WI,Wisconsin,17.46
+2024-07,WV,West Virginia,15.12
+2024-07,WY,Wyoming,13.42
+2024-08,AK,Alaska,26.44
+2024-08,AL,Alabama,14.95
+2024-08,AR,Arkansas,12.51
+2024-08,AZ,Arizona,14.81
+2024-08,CA,California,31.22
+2024-08,CO,Colorado,15.43
+2024-08,CT,Connecticut,29.96
+2024-08,DC,District of Columbia,17.4
+2024-08,DE,Delaware,15.79
+2024-08,FL,Florida,13.6
+2024-08,GA,Georgia,14.83
+2024-08,HI,Hawaii,42.26
+2024-08,IA,Iowa,14.78
+2024-08,ID,Idaho,12.04
+2024-08,IL,Illinois,15.62
+2024-08,IN,Indiana,14.79
+2024-08,KS,Kansas,14.43
+2024-08,KY,Kentucky,12.66
+2024-08,LA,Louisiana,11.68
+2024-08,MA,Massachusetts,29.56
+2024-08,MD,Maryland,17.83
+2024-08,ME,Maine,23.77
+2024-08,MI,Michigan,19.77
+2024-08,MN,Minnesota,16.45
+2024-08,MO,Missouri,14.72
+2024-08,MS,Mississippi,12.91
+2024-08,MT,Montana,13.28
+2024-08,NC,North Carolina,13.91
+2024-08,ND,North Dakota,12.73
+2024-08,NE,Nebraska,12.29
+2024-08,NH,New Hampshire,22.93
+2024-08,NJ,New Jersey,20.63
+2024-08,NM,New Mexico,14.91
+2024-08,NV,Nevada,13.72
+2024-08,NY,New York,25.2
+2024-08,OH,Ohio,15.73
+2024-08,OK,Oklahoma,12.74
+2024-08,OR,Oregon,14.95
+2024-08,PA,Pennsylvania,17.57
+2024-08,RI,Rhode Island,26.83
+2024-08,SC,South Carolina,14.31
+2024-08,SD,South Dakota,13.64
+2024-08,TN,Tennessee,12.25
+2024-08,TX,Texas,14.88
+2024-08,US,U.S. Total,16.6
+2024-08,UT,Utah,13.02
+2024-08,VA,Virginia,14.17
+2024-08,VT,Vermont,21.26
+2024-08,WA,Washington,12.16
+2024-08,WI,Wisconsin,17.57
+2024-08,WV,West Virginia,15.41
+2024-08,WY,Wyoming,13.77
+2024-09,AK,Alaska,25.84
+2024-09,AL,Alabama,15.45
+2024-09,AR,Arkansas,12.83
+2024-09,AZ,Arizona,14.91
+2024-09,CA,California,31.83
+2024-09,CO,Colorado,15.57
+2024-09,CT,Connecticut,33.05
+2024-09,DC,District of Columbia,18.03
+2024-09,DE,Delaware,16.8
+2024-09,FL,Florida,14.01
+2024-09,GA,Georgia,13.63
+2024-09,HI,Hawaii,40.88
+2024-09,IA,Iowa,14.05
+2024-09,ID,Idaho,12.36
+2024-09,IL,Illinois,15.8
+2024-09,IN,Indiana,14.82
+2024-09,KS,Kansas,14.69
+2024-09,KY,Kentucky,12.41
+2024-09,LA,Louisiana,12.04
+2024-09,MA,Massachusetts,29.26
+2024-09,MD,Maryland,18.36
+2024-09,ME,Maine,26.26
+2024-09,MI,Michigan,20.12
+2024-09,MN,Minnesota,16.45
+2024-09,MO,Missouri,14.62
+2024-09,MS,Mississippi,13.15
+2024-09,MT,Montana,13.45
+2024-09,NC,North Carolina,14.87
+2024-09,ND,North Dakota,12.85
+2024-09,NE,Nebraska,12.91
+2024-09,NH,New Hampshire,24.93
+2024-09,NJ,New Jersey,19.32
+2024-09,NM,New Mexico,15.04
+2024-09,NV,Nevada,14.03
+2024-09,NY,New York,25.05
+2024-09,OH,Ohio,15.75
+2024-09,OK,Oklahoma,13.81
+2024-09,OR,Oregon,15.29
+2024-09,PA,Pennsylvania,17.78
+2024-09,RI,Rhode Island,28.71
+2024-09,SC,South Carolina,14.79
+2024-09,SD,South Dakota,13.84
+2024-09,TN,Tennessee,12.42
+2024-09,TX,Texas,15.06
+2024-09,US,U.S. Total,16.82
+2024-09,UT,Utah,13.6
+2024-09,VA,Virginia,15.24
+2024-09,VT,Vermont,22.46
+2024-09,WA,Washington,12.39
+2024-09,WI,Wisconsin,17.73
+2024-09,WV,West Virginia,15.84
+2024-09,WY,Wyoming,13.91
+2024-10,AK,Alaska,25.64
+2024-10,AL,Alabama,15.63
+2024-10,AR,Arkansas,12.69
+2024-10,AZ,Arizona,14.98
+2024-10,CA,California,32.45
+2024-10,CO,Colorado,15.26
+2024-10,CT,Connecticut,30
+2024-10,DC,District of Columbia,18.59
+2024-10,DE,Delaware,18.07
+2024-10,FL,Florida,14.16
+2024-10,GA,Georgia,13.92
+2024-10,HI,Hawaii,41.42
+2024-10,IA,Iowa,13.17
+2024-10,ID,Idaho,12.2
+2024-10,IL,Illinois,16.48
+2024-10,IN,Indiana,15.73
+2024-10,KS,Kansas,14.34
+2024-10,KY,Kentucky,13.31
+2024-10,LA,Louisiana,11.95
+2024-10,MA,Massachusetts,29.25
+2024-10,MD,Maryland,19.21
+2024-10,ME,Maine,25.78
+2024-10,MI,Michigan,19.4
+2024-10,MN,Minnesota,15.96
+2024-10,MO,Missouri,12.4
+2024-10,MS,Mississippi,13.69
+2024-10,MT,Montana,13.32
+2024-10,NC,North Carolina,15.23
+2024-10,ND,North Dakota,12.08
+2024-10,NE,Nebraska,11.88
+2024-10,NH,New Hampshire,24.78
+2024-10,NJ,New Jersey,19.56
+2024-10,NM,New Mexico,14.08
+2024-10,NV,Nevada,14.6
+2024-10,NY,New York,25.05
+2024-10,OH,Ohio,16.57
+2024-10,OK,Oklahoma,13.87
+2024-10,OR,Oregon,15.33
+2024-10,PA,Pennsylvania,18.43
+2024-10,RI,Rhode Island,27.76
+2024-10,SC,South Carolina,15.4
+2024-10,SD,South Dakota,13.66
+2024-10,TN,Tennessee,12.74
+2024-10,TX,Texas,15.67
+2024-10,US,U.S. Total,17.09
+2024-10,UT,Utah,12.82
+2024-10,VA,Virginia,14.79
+2024-10,VT,Vermont,23.04
+2024-10,WA,Washington,12.48
+2024-10,WI,Wisconsin,17.16
+2024-10,WV,West Virginia,16.36
+2024-10,WY,Wyoming,14.05
+2024-11,AK,Alaska,24.81
+2024-11,AL,Alabama,15.57
+2024-11,AR,Arkansas,12.64
+2024-11,AZ,Arizona,15.11
+2024-11,CA,California,30.18
+2024-11,CO,Colorado,14.9
+2024-11,CT,Connecticut,29.15
+2024-11,DC,District of Columbia,18.93
+2024-11,DE,Delaware,18.22
+2024-11,FL,Florida,14.23
+2024-11,GA,Georgia,14.23
+2024-11,HI,Hawaii,39.66
+2024-11,IA,Iowa,13.18
+2024-11,ID,Idaho,11.28
+2024-11,IL,Illinois,17.06
+2024-11,IN,Indiana,16.24
+2024-11,KS,Kansas,14.67
+2024-11,KY,Kentucky,13.75
+2024-11,LA,Louisiana,11.99
+2024-11,MA,Massachusetts,30.22
+2024-11,MD,Maryland,18.4
+2024-11,ME,Maine,25.17
+2024-11,MI,Michigan,18.84
+2024-11,MN,Minnesota,15.01
+2024-11,MO,Missouri,12.53
+2024-11,MS,Mississippi,14.17
+2024-11,MT,Montana,12.51
+2024-11,NC,North Carolina,14.86
+2024-11,ND,North Dakota,11.31
+2024-11,NE,Nebraska,11.96
+2024-11,NH,New Hampshire,24.46
+2024-11,NJ,New Jersey,19.58
+2024-11,NM,New Mexico,13.98
+2024-11,NV,Nevada,15.25
+2024-11,NY,New York,24.74
+2024-11,OH,Ohio,16.47
+2024-11,OK,Oklahoma,12.87
+2024-11,OR,Oregon,14.91
+2024-11,PA,Pennsylvania,18.04
+2024-11,RI,Rhode Island,35.61
+2024-11,SC,South Carolina,15.62
+2024-11,SD,South Dakota,13.27
+2024-11,TN,Tennessee,13.56
+2024-11,TX,Texas,15.68
+2024-11,US,U.S. Total,16.85
+2024-11,UT,Utah,12.2
+2024-11,VA,Virginia,14.73
+2024-11,VT,Vermont,25.16
+2024-11,WA,Washington,12.37
+2024-11,WI,Wisconsin,16.93
+2024-11,WV,West Virginia,15.84
+2024-11,WY,Wyoming,12.75
+2024-12,AK,Alaska,23.65
+2024-12,AL,Alabama,14.97
+2024-12,AR,Arkansas,11.77
+2024-12,AZ,Arizona,15.14
+2024-12,CA,California,30.62
+2024-12,CO,Colorado,15.1
+2024-12,CT,Connecticut,28.12
+2024-12,DC,District of Columbia,18.79
+2024-12,DE,Delaware,16.79
+2024-12,FL,Florida,14.19
+2024-12,GA,Georgia,13.46
+2024-12,HI,Hawaii,42.39
+2024-12,IA,Iowa,12.3
+2024-12,ID,Idaho,10.95
+2024-12,IL,Illinois,15.96
+2024-12,IN,Indiana,14.33
+2024-12,KS,Kansas,13.8
+2024-12,KY,Kentucky,13.09
+2024-12,LA,Louisiana,11.81
+2024-12,MA,Massachusetts,31.17
+2024-12,MD,Maryland,18.13
+2024-12,ME,Maine,26.21
+2024-12,MI,Michigan,18.42
+2024-12,MN,Minnesota,14.1
+2024-12,MO,Missouri,11.57
+2024-12,MS,Mississippi,13.57
+2024-12,MT,Montana,11.88
+2024-12,NC,North Carolina,13.51
+2024-12,ND,North Dakota,10.23
+2024-12,NE,Nebraska,10.58
+2024-12,NH,New Hampshire,23.68
+2024-12,NJ,New Jersey,19.41
+2024-12,NM,New Mexico,14.3
+2024-12,NV,Nevada,14.87
+2024-12,NY,New York,24.41
+2024-12,OH,Ohio,15.88
+2024-12,OK,Oklahoma,11.67
+2024-12,OR,Oregon,14.19
+2024-12,PA,Pennsylvania,17.56
+2024-12,RI,Rhode Island,25.4
+2024-12,SC,South Carolina,13.95
+2024-12,SD,South Dakota,12.27
+2024-12,TN,Tennessee,12.93
+2024-12,TX,Texas,15.36
+2024-12,US,U.S. Total,16.27
+2024-12,UT,Utah,12.27
+2024-12,VA,Virginia,14.37
+2024-12,VT,Vermont,22.05
+2024-12,WA,Washington,11.85
+2024-12,WI,Wisconsin,16.26
+2024-12,WV,West Virginia,14.48
+2024-12,WY,Wyoming,11.77
+2026-01,AK,Alaska,25.44
+2026-01,AL,Alabama,16.06
+2026-01,AR,Arkansas,12.35
+2026-01,AZ,Arizona,15.61
+2026-01,CA,California,30.29
+2026-01,CO,Colorado,16.44
+2026-01,CT,Connecticut,28.3
+2026-01,DC,District of Columbia,23.72
+2026-01,DE,Delaware,16.51
+2026-01,FL,Florida,15.92
+2026-01,GA,Georgia,14.45
+2026-01,HI,Hawaii,39.79
+2026-01,IA,Iowa,12.82
+2026-01,ID,Idaho,12.06
+2026-01,IL,Illinois,16.36
+2026-01,IN,Indiana,16.19
+2026-01,KS,Kansas,14.29
+2026-01,KY,Kentucky,14.27
+2026-01,LA,Louisiana,12.46
+2026-01,MA,Massachusetts,31.16
+2026-01,MD,Maryland,20.61
+2026-01,ME,Maine,30.73
+2026-01,MI,Michigan,19.52
+2026-01,MN,Minnesota,14.96
+2026-01,MO,Missouri,11.8
+2026-01,MS,Mississippi,14.24
+2026-01,MT,Montana,12.85
+2026-01,NC,North Carolina,13.68
+2026-01,ND,North Dakota,10.92
+2026-01,NE,Nebraska,11.59
+2026-01,NH,New Hampshire,26.32
+2026-01,NJ,New Jersey,23.13
+2026-01,NM,New Mexico,14.7
+2026-01,NV,Nevada,13.98
+2026-01,NY,New York,28.37
+2026-01,OH,Ohio,17.59
+2026-01,OK,Oklahoma,12.62
+2026-01,OR,Oregon,14.65
+2026-01,PA,Pennsylvania,20.19
+2026-01,RI,Rhode Island,30.14
+2026-01,SC,South Carolina,15.41
+2026-01,SD,South Dakota,13.58
+2026-01,TN,Tennessee,13.1
+2026-01,TX,Texas,15.67
+2026-01,US,U.S. Total,17.45
+2026-01,UT,Utah,12.88
+2026-01,VA,Virginia,15.87
+2026-01,VT,Vermont,23.29
+2026-01,WA,Washington,13.8
+2026-01,WI,Wisconsin,18.18
+2026-01,WV,West Virginia,14.77
+2026-01,WY,Wyoming,12.84
+2026-02,AK,Alaska,25.86
+2026-02,AL,Alabama,16.18
+2026-02,AR,Arkansas,12.73
+2026-02,AZ,Arizona,16.03
+2026-02,CA,California,33.22
+2026-02,CO,Colorado,16.79
+2026-02,CT,Connecticut,30.77
+2026-02,DC,District of Columbia,23.96
+2026-02,DE,Delaware,16.27
+2026-02,FL,Florida,15.8
+2026-02,GA,Georgia,14.13
+2026-02,HI,Hawaii,43
+2026-02,IA,Iowa,12.72
+2026-02,ID,Idaho,12.63
+2026-02,IL,Illinois,17.83
+2026-02,IN,Indiana,16.06
+2026-02,KS,Kansas,15.11
+2026-02,KY,Kentucky,13.42
+2026-02,LA,Louisiana,12.87
+2026-02,MA,Massachusetts,30.46
+2026-02,MD,Maryland,20.08
+2026-02,ME,Maine,32.17
+2026-02,MI,Michigan,19.99
+2026-02,MN,Minnesota,15.37
+2026-02,MO,Missouri,12.17
+2026-02,MS,Mississippi,14.72
+2026-02,MT,Montana,13.32
+2026-02,NC,North Carolina,14.64
+2026-02,ND,North Dakota,11.64
+2026-02,NE,Nebraska,11.6
+2026-02,NH,New Hampshire,26.52
+2026-02,NJ,New Jersey,23.12
+2026-02,NM,New Mexico,15.07
+2026-02,NV,Nevada,14.38
+2026-02,NY,New York,29.92
+2026-02,OH,Ohio,17.61
+2026-02,OK,Oklahoma,12.89
+2026-02,OR,Oregon,14.63
+2026-02,PA,Pennsylvania,20.3
+2026-02,RI,Rhode Island,29.45
+2026-02,SC,South Carolina,16.15
+2026-02,SD,South Dakota,13.22
+2026-02,TN,Tennessee,12.82
+2026-02,TX,Texas,15.42
+2026-02,US,U.S. Total,17.65
+2026-02,UT,Utah,13.33
+2026-02,VA,Virginia,15.96
+2026-02,VT,Vermont,23.27
+2026-02,WA,Washington,14.1
+2026-02,WI,Wisconsin,18.73
+2026-02,WV,West Virginia,14.41
+2026-02,WY,Wyoming,13.03
+2026-03,AK,Alaska,27.16
+2026-03,AL,Alabama,17.15
+2026-03,AR,Arkansas,13.63
+2026-03,AZ,Arizona,15.61
+2026-03,CA,California,33.28
+2026-03,CO,Colorado,16.74
+2026-03,CT,Connecticut,30.45
+2026-03,DC,District of Columbia,25
+2026-03,DE,Delaware,17.64
+2026-03,FL,Florida,15.37
+2026-03,GA,Georgia,15.01
+2026-03,HI,Hawaii,42.23
+2026-03,IA,Iowa,13.41
+2026-03,ID,Idaho,13
+2026-03,IL,Illinois,18.85
+2026-03,IN,Indiana,17.85
+2026-03,KS,Kansas,15.34
+2026-03,KY,Kentucky,14.89
+2026-03,LA,Louisiana,14.16
+2026-03,MA,Massachusetts,30.21
+2026-03,MD,Maryland,22.2
+2026-03,ME,Maine,28.31
+2026-03,MI,Michigan,21.19
+2026-03,MN,Minnesota,15.69
+2026-03,MO,Missouri,13.44
+2026-03,MS,Mississippi,16.3
+2026-03,MT,Montana,13.47
+2026-03,NC,North Carolina,16
+2026-03,ND,North Dakota,11.94
+2026-03,NE,Nebraska,12.91
+2026-03,NH,New Hampshire,26.92
+2026-03,NJ,New Jersey,23.48
+2026-03,NM,New Mexico,14.81
+2026-03,NV,Nevada,14.16
+2026-03,NY,New York,28.55
+2026-03,OH,Ohio,18.78
+2026-03,OK,Oklahoma,13.57
+2026-03,OR,Oregon,14.88
+2026-03,PA,Pennsylvania,20.92
+2026-03,RI,Rhode Island,29.91
+2026-03,SC,South Carolina,16.46
+2026-03,SD,South Dakota,14.28
+2026-03,TN,Tennessee,15.08
+2026-03,TX,Texas,16.39
+2026-03,US,U.S. Total,18.6
+2026-03,UT,Utah,13.17
+2026-03,VA,Virginia,17.05
+2026-03,VT,Vermont,24.11
+2026-03,WA,Washington,14.39
+2026-03,WI,Wisconsin,18.78
+2026-03,WV,West Virginia,16.37
+2026-03,WY,Wyoming,13.59
+2026-04,AK,Alaska,27.35
+2026-04,AL,Alabama,17.41
+2026-04,AR,Arkansas,14.16
+2026-04,AZ,Arizona,15.48
+2026-04,CA,California,35.29
+2026-04,CO,Colorado,16.54
+2026-04,CT,Connecticut,32.24
+2026-04,DC,District of Columbia,25.41
+2026-04,DE,Delaware,18.79
+2026-04,FL,Florida,15.61
+2026-04,GA,Georgia,15.37
+2026-04,HI,Hawaii,46.62
+2026-04,IA,Iowa,13.86
+2026-04,ID,Idaho,12.7
+2026-04,IL,Illinois,20.47
+2026-04,IN,Indiana,17.9
+2026-04,KS,Kansas,15.78
+2026-04,KY,Kentucky,15.02
+2026-04,LA,Louisiana,14.44
+2026-04,MA,Massachusetts,29.45
+2026-04,MD,Maryland,22.07
+2026-04,ME,Maine,28.42
+2026-04,MI,Michigan,21.39
+2026-04,MN,Minnesota,16.39
+2026-04,MO,Missouri,14.01
+2026-04,MS,Mississippi,16.76
+2026-04,MT,Montana,13.9
+2026-04,NC,North Carolina,16.25
+2026-04,ND,North Dakota,12.35
+2026-04,NE,Nebraska,13.29
+2026-04,NH,New Hampshire,27.24
+2026-04,NJ,New Jersey,23.53
+2026-04,NM,New Mexico,15.15
+2026-04,NV,Nevada,14.29
+2026-04,NY,New York,29.45
+2026-04,OH,Ohio,19.49
+2026-04,OK,Oklahoma,13.31
+2026-04,OR,Oregon,15.78
+2026-04,PA,Pennsylvania,21.47
+2026-04,RI,Rhode Island,28.3
+2026-04,SC,South Carolina,17.06
+2026-04,SD,South Dakota,14.52
+2026-04,TN,Tennessee,14.94
+2026-04,TX,Texas,17
+2026-04,US,U.S. Total,18.86
+2026-04,UT,Utah,13.29
+2026-04,VA,Virginia,17.38
+2026-04,VT,Vermont,24.57
+2026-04,WA,Washington,14.36
+2026-04,WI,Wisconsin,19.21
+2026-04,WV,West Virginia,16.06
+2026-04,WY,Wyoming,14.68
+2026-05,AK,Alaska,28.19
+2026-05,AL,Alabama,16.77
+2026-05,AR,Arkansas,14.36
+2026-05,AZ,Arizona,15.23
+2026-05,CA,California,33.25
+2026-05,CO,Colorado,16.16
+2026-05,CT,Connecticut,27.37
+2026-05,DC,District of Columbia,25.4
+2026-05,DE,Delaware,19.38
+2026-05,FL,Florida,15.17
+2026-05,GA,Georgia,15.84
+2026-05,HI,Hawaii,52
+2026-05,IA,Iowa,14.14
+2026-05,ID,Idaho,12.35
+2026-05,IL,Illinois,23.85
+2026-05,IN,Indiana,18.15
+2026-05,KS,Kansas,15.13
+2026-05,KY,Kentucky,14.98
+2026-05,LA,Louisiana,14.15
+2026-05,MA,Massachusetts,28.82
+2026-05,MD,Maryland,21.78
+2026-05,ME,Maine,28.63
+2026-05,MI,Michigan,22.01
+2026-05,MN,Minnesota,16.95
+2026-05,MO,Missouri,13.68
+2026-05,MS,Mississippi,16.16
+2026-05,MT,Montana,14.67
+2026-05,NC,North Carolina,15.09
+2026-05,ND,North Dakota,13.61
+2026-05,NE,Nebraska,13.59
+2026-05,NH,New Hampshire,27.33
+2026-05,NJ,New Jersey,23.27
+2026-05,NM,New Mexico,14.12
+2026-05,NV,Nevada,13.6
+2026-05,NY,New York,29.93
+2026-05,OH,Ohio,19.52
+2026-05,OK,Oklahoma,13.38
+2026-05,OR,Oregon,16.27
+2026-05,PA,Pennsylvania,21.55
+2026-05,RI,Rhode Island,29.46
+2026-05,SC,South Carolina,16.18
+2026-05,SD,South Dakota,15.73
+2026-05,TN,Tennessee,14.47
+2026-05,TX,Texas,16.44
+2026-05,US,U.S. Total,18.44
+2026-05,UT,Utah,12.96
+2026-05,VA,Virginia,17.61
+2026-05,VT,Vermont,24.89
+2026-05,WA,Washington,14.95
+2026-05,WI,Wisconsin,19.74
+2026-05,WV,West Virginia,16.8
+2026-05,WY,Wyoming,14.8
+2026-06,AK,Alaska,28.21
+2026-06,AL,Alabama,16.4
+2026-06,AR,Arkansas,14.12
+2026-06,AZ,Arizona,15.18
+2026-06,CA,California,34.74
+2026-06,CO,Colorado,17.13
+2026-06,CT,Connecticut,24.32
+2026-06,DC,District of Columbia,24.39
+2026-06,DE,Delaware,19.29
+2026-06,FL,Florida,15.1
+2026-06,GA,Georgia,16.36
+2026-06,HI,Hawaii,52.72
+2026-06,IA,Iowa,15.93
+2026-06,ID,Idaho,14.37
+2026-06,IL,Illinois,19.89
+2026-06,IN,Indiana,17.51
+2026-06,KS,Kansas,15.71
+2026-06,KY,Kentucky,14.26
+2026-06,LA,Louisiana,13.49
+2026-06,MA,Massachusetts,29.61
+2026-06,MD,Maryland,21.84
+2026-06,ME,Maine,29.59
+2026-06,MI,Michigan,22.99
+2026-06,MN,Minnesota,17.52
+2026-06,MO,Missouri,16.22
+2026-06,MS,Mississippi,14.88
+2026-06,MT,Montana,15.14
+2026-06,NC,North Carolina,14.74
+2026-06,ND,North Dakota,14.12
+2026-06,NE,Nebraska,13.25
+2026-06,NH,New Hampshire,27.01
+2026-06,NJ,New Jersey,24.95
+2026-06,NM,New Mexico,15.06
+2026-06,NV,Nevada,13.11
+2026-06,NY,New York,29.49
+2026-06,OH,Ohio,19.19
+2026-06,OK,Oklahoma,14.33
+2026-06,OR,Oregon,16.32
+2026-06,PA,Pennsylvania,21.73
+2026-06,RI,Rhode Island,29.23
+2026-06,SC,South Carolina,15.55
+2026-06,SD,South Dakota,15.36
+2026-06,TN,Tennessee,14.07
+2026-06,TX,Texas,15.94
+2026-06,US,U.S. Total,18.35
+2026-06,UT,Utah,13.37
+2026-06,VA,Virginia,17.22
+2026-06,VT,Vermont,24.44
+2026-06,WA,Washington,14.91
+2026-06,WI,Wisconsin,19.56
+2026-06,WV,West Virginia,15.45
+2026-06,WY,Wyoming,15.24
+2026-07,AK,Alaska,28.83
+2026-07,AL,Alabama,16.4
+2026-07,AR,Arkansas,14.33
+2026-07,AZ,Arizona,15.38
+2026-07,CA,California,33.61
+2026-07,CO,Colorado,17
+2026-07,CT,Connecticut,24.16
+2026-07,DC,District of Columbia,25.21
+2026-07,DE,Delaware,18.48
+2026-07,FL,Florida,15.03
+2026-07,GA,Georgia,16.27
+2026-07,HI,Hawaii,48
+2026-07,IA,Iowa,15.99
+2026-07,ID,Idaho,13.73
+2026-07,IL,Illinois,19.22
+2026-07,IN,Indiana,16.73
+2026-07,KS,Kansas,15.27
+2026-07,KY,Kentucky,13.81
+2026-07,LA,Louisiana,12.72
+2026-07,MA,Massachusetts,30.49
+2026-07,MD,Maryland,21.41
+2026-07,ME,Maine,32.41
+2026-07,MI,Michigan,23.05
+2026-07,MN,Minnesota,17.45
+2026-07,MO,Missouri,16.09
+2026-07,MS,Mississippi,14.54
+2026-07,MT,Montana,14.99
+2026-07,NC,North Carolina,15.16
+2026-07,ND,North Dakota,13.41
+2026-07,NE,Nebraska,13.78
+2026-07,NH,New Hampshire,26.6
+2026-07,NJ,New Jersey,25.19
+2026-07,NM,New Mexico,16.09
+2026-07,NV,Nevada,12.77
+2026-07,NY,New York,29.89
+2026-07,OH,Ohio,19.45
+2026-07,OK,Oklahoma,14.35
+2026-07,OR,Oregon,15.97
+2026-07,PA,Pennsylvania,21.71
+2026-07,RI,Rhode Island,28.29
+2026-07,SC,South Carolina,15.47
+2026-07,SD,South Dakota,15.37
+2026-07,TN,Tennessee,13.71
+2026-07,TX,Texas,15.88
+2026-07,US,U.S. Total,18.31
+2026-07,UT,Utah,13.12
+2026-07,VA,Virginia,17.55
+2026-07,VT,Vermont,23.75
+2026-07,WA,Washington,14.71
+2026-07,WI,Wisconsin,19.06
+2026-07,WV,West Virginia,15.78
+2026-07,WY,Wyoming,14.36
+2026-08,AK,Alaska,29.41
+2026-08,AL,Alabama,16.33
+2026-08,AR,Arkansas,14.37
+2026-08,AZ,Arizona,15.05
+2026-08,CA,California,29.75
+2026-08,CO,Colorado,17.17
+2026-08,CT,Connecticut,24.51
+2026-08,DC,District of Columbia,25.98
+2026-08,DE,Delaware,18.7
+2026-08,FL,Florida,14.99
+2026-08,GA,Georgia,15.9
+2026-08,HI,Hawaii,47.18
+2026-08,IA,Iowa,17.06
+2026-08,ID,Idaho,13.37
+2026-08,IL,Illinois,19.32
+2026-08,IN,Indiana,17.02
+2026-08,KS,Kansas,15.47
+2026-08,KY,Kentucky,13.8
+2026-08,LA,Louisiana,12.87
+2026-08,MA,Massachusetts,30.48
+2026-08,MD,Maryland,21.4
+2026-08,ME,Maine,32.11
+2026-08,MI,Michigan,22.99
+2026-08,MN,Minnesota,17.2
+2026-08,MO,Missouri,16.02
+2026-08,MS,Mississippi,14.43
+2026-08,MT,Montana,15.57
+2026-08,NC,North Carolina,14.95
+2026-08,ND,North Dakota,13.31
+2026-08,NE,Nebraska,13.54
+2026-08,NH,New Hampshire,27.64
+2026-08,NJ,New Jersey,24.61
+2026-08,NM,New Mexico,16.51
+2026-08,NV,Nevada,12.72
+2026-08,NY,New York,28.65
+2026-08,OH,Ohio,19.38
+2026-08,OK,Oklahoma,14.82
+2026-08,OR,Oregon,15.92
+2026-08,PA,Pennsylvania,21.77
+2026-08,RI,Rhode Island,28.18
+2026-08,SC,South Carolina,15.76
+2026-08,SD,South Dakota,15.15
+2026-08,TN,Tennessee,13.42
+2026-08,TX,Texas,15.91
+2026-08,US,U.S. Total,18.16
+2026-08,UT,Utah,13.31
+2026-08,VA,Virginia,17.64
+2026-08,VT,Vermont,23.84
+2026-08,WA,Washington,14.63
+2026-08,WI,Wisconsin,19.41
+2026-08,WV,West Virginia,16.31
+2026-08,WY,Wyoming,14.43
+2026-09,AK,Alaska,28
+2026-09,AL,Alabama,16.64
+2026-09,AR,Arkansas,14.54
+2026-09,AZ,Arizona,14.92
+2026-09,CA,California,30.86
+2026-09,CO,Colorado,17.88
+2026-09,CT,Connecticut,27.09
+2026-09,DC,District of Columbia,25.82
+2026-09,DE,Delaware,18.89
+2026-09,FL,Florida,14.74
+2026-09,GA,Georgia,16.27
+2026-09,HI,Hawaii,48.31
+2026-09,IA,Iowa,14.99
+2026-09,ID,Idaho,14.39
+2026-09,IL,Illinois,19.14
+2026-09,IN,Indiana,17.05
+2026-09,KS,Kansas,15.83
+2026-09,KY,Kentucky,13.54
+2026-09,LA,Louisiana,13.33
+2026-09,MA,Massachusetts,30.97
+2026-09,MD,Maryland,21.54
+2026-09,ME,Maine,31.29
+2026-09,MI,Michigan,23.17
+2026-09,MN,Minnesota,17.37
+2026-09,MO,Missouri,16.01
+2026-09,MS,Mississippi,14.47
+2026-09,MT,Montana,15.69
+2026-09,NC,North Carolina,15.41
+2026-09,ND,North Dakota,14.29
+2026-09,NE,Nebraska,13.87
+2026-09,NH,New Hampshire,29.17
+2026-09,NJ,New Jersey,24.64
+2026-09,NM,New Mexico,16.96
+2026-09,NV,Nevada,13.25
+2026-09,NY,New York,28.42
+2026-09,OH,Ohio,19.09
+2026-09,OK,Oklahoma,15.22
+2026-09,OR,Oregon,15.73
+2026-09,PA,Pennsylvania,22.2
+2026-09,RI,Rhode Island,29.93
+2026-09,SC,South Carolina,16.5
+2026-09,SD,South Dakota,16.31
+2026-09,TN,Tennessee,13.29
+2026-09,TX,Texas,15.91
+2026-09,US,U.S. Total,18.17
+2026-09,UT,Utah,13.41
+2026-09,VA,Virginia,17.74
+2026-09,VT,Vermont,24.83
+2026-09,WA,Washington,15
+2026-09,WI,Wisconsin,19.42
+2026-09,WV,West Virginia,16.23
+2026-09,WY,Wyoming,14.96
+2026-10,AK,Alaska,28.54
+2026-10,AL,Alabama,16.8
+2026-10,AR,Arkansas,13.84
+2026-10,AZ,Arizona,15.46
+2026-10,CA,California,32.78
+2026-10,CO,Colorado,17.04
+2026-10,CT,Connecticut,25.26
+2026-10,DC,District of Columbia,26.66
+2026-10,DE,Delaware,19.9
+2026-10,FL,Florida,15.38
+2026-10,GA,Georgia,15.11
+2026-10,HI,Hawaii,49.68
+2026-10,IA,Iowa,14.45
+2026-10,ID,Idaho,13.25
+2026-10,IL,Illinois,19.95
+2026-10,IN,Indiana,18.14
+2026-10,KS,Kansas,15.45
+2026-10,KY,Kentucky,14.17
+2026-10,LA,Louisiana,13.5
+2026-10,MA,Massachusetts,30.94
+2026-10,MD,Maryland,22.2
+2026-10,ME,Maine,30.44
+2026-10,MI,Michigan,22.84
+2026-10,MN,Minnesota,15.8
+2026-10,MO,Missouri,13.46
+2026-10,MS,Mississippi,15.34
+2026-10,MT,Montana,15.12
+2026-10,NC,North Carolina,16.77
+2026-10,ND,North Dakota,13.42
+2026-10,NE,Nebraska,13.73
+2026-10,NH,New Hampshire,29.24
+2026-10,NJ,New Jersey,23.36
+2026-10,NM,New Mexico,16.15
+2026-10,NV,Nevada,13.77
+2026-10,NY,New York,28.59
+2026-10,OH,Ohio,19.77
+2026-10,OK,Oklahoma,14.66
+2026-10,OR,Oregon,16.37
+2026-10,PA,Pennsylvania,22.14
+2026-10,RI,Rhode Island,34.22
+2026-10,SC,South Carolina,16.95
+2026-10,SD,South Dakota,15.75
+2026-10,TN,Tennessee,13.21
+2026-10,TX,Texas,16.17
+2026-10,US,U.S. Total,18.64
+2026-10,UT,Utah,12.78
+2026-10,VA,Virginia,17.89
+2026-10,VT,Vermont,25.77
+2026-10,WA,Washington,15.04
+2026-10,WI,Wisconsin,18.94
+2026-10,WV,West Virginia,16.76
+2026-10,WY,Wyoming,15.75
